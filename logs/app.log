@@ -1,0 +1,416 @@
+2026-07-02 19:09:47,235 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-02 19:09:47,238 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-02 19:09:47,367 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-02 19:09:47,369 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-02 19:09:47,393 | INFO | werkzeug |  * Restarting with stat
+2026-07-02 19:09:48,990 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-02 19:09:48,992 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-02 19:09:49,049 | WARNING | werkzeug |  * Debugger is active!
+2026-07-02 19:09:49,061 | INFO | werkzeug |  * Debugger PIN: 125-405-942
+2026-07-02 19:09:54,253 | INFO | werkzeug | 127.0.0.1 - - [02/Jul/2026 19:09:54] "GET / HTTP/1.1" 200 -
+2026-07-02 19:09:54,605 | INFO | werkzeug | 127.0.0.1 - - [02/Jul/2026 19:09:54] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-07-02 19:09:54,608 | INFO | werkzeug | 127.0.0.1 - - [02/Jul/2026 19:09:54] "GET /static/js/script.js HTTP/1.1" 200 -
+2026-07-02 22:41:58,358 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-02 22:41:58,359 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-02 22:41:58,412 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-02 22:41:58,413 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-02 22:41:58,415 | INFO | werkzeug |  * Restarting with stat
+2026-07-02 22:41:59,064 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-02 22:41:59,066 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-02 22:41:59,092 | WARNING | werkzeug |  * Debugger is active!
+2026-07-02 22:41:59,105 | INFO | werkzeug |  * Debugger PIN: 125-405-942
+2026-07-02 22:42:07,047 | INFO | werkzeug | 127.0.0.1 - - [02/Jul/2026 22:42:07] "GET / HTTP/1.1" 200 -
+2026-07-02 22:42:07,546 | INFO | werkzeug | 127.0.0.1 - - [02/Jul/2026 22:42:07] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-07-02 22:42:07,550 | INFO | werkzeug | 127.0.0.1 - - [02/Jul/2026 22:42:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-03 16:03:58,538 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:03:58,540 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:03:58,641 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-03 16:03:58,641 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-03 16:03:58,644 | INFO | werkzeug |  * Restarting with stat
+2026-07-03 16:03:59,498 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:03:59,499 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:03:59,529 | WARNING | werkzeug |  * Debugger is active!
+2026-07-03 16:03:59,539 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-03 16:04:05,686 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:04:05] "GET / HTTP/1.1" 200 -
+2026-07-03 16:04:05,982 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:04:05] "GET /static/js/script.js HTTP/1.1" 200 -
+2026-07-03 16:04:05,986 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:04:05] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-07-03 16:15:47,399 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:15:47,402 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:15:47,494 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-03 16:15:47,495 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-03 16:15:47,498 | INFO | werkzeug |  * Restarting with stat
+2026-07-03 16:15:48,226 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:15:48,228 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:15:48,259 | WARNING | werkzeug |  * Debugger is active!
+2026-07-03 16:15:48,276 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-03 16:15:52,938 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:15:52] "GET / HTTP/1.1" 200 -
+2026-07-03 16:15:53,399 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:15:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-03 16:15:53,400 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:15:53] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-07-03 16:17:17,050 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:17:17,054 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:17:17,207 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-03 16:17:17,208 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-03 16:17:17,215 | INFO | werkzeug |  * Restarting with stat
+2026-07-03 16:17:18,134 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:17:18,135 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:17:18,164 | WARNING | werkzeug |  * Debugger is active!
+2026-07-03 16:17:18,172 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-03 16:17:22,171 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:17:22] "GET / HTTP/1.1" 200 -
+2026-07-03 16:17:22,524 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:17:22] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-07-03 16:17:22,536 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:17:22] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-07-03 16:22:38,006 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:22:38,007 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:22:38,088 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-03 16:22:38,089 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-03 16:22:38,094 | INFO | werkzeug |  * Restarting with stat
+2026-07-03 16:22:39,112 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:22:39,114 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:22:39,145 | WARNING | werkzeug |  * Debugger is active!
+2026-07-03 16:22:39,150 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-03 16:22:45,794 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:22:45] "GET / HTTP/1.1" 200 -
+2026-07-03 16:22:46,035 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:22:46] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-07-03 16:22:46,037 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:22:46] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-07-03 16:29:15,238 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:29:15,242 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:29:15,512 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-03 16:29:15,512 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-03 16:29:15,520 | INFO | werkzeug |  * Restarting with stat
+2026-07-03 16:29:16,434 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 16:29:16,435 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 16:29:16,456 | WARNING | werkzeug |  * Debugger is active!
+2026-07-03 16:29:16,470 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-03 16:29:25,505 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:29:25] "GET / HTTP/1.1" 200 -
+2026-07-03 16:29:25,742 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:29:25] "GET /static/js/script.js HTTP/1.1" 200 -
+2026-07-03 16:29:25,762 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:29:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-03 16:29:57,185 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:29:57] "POST /index HTTP/1.1" 200 -
+2026-07-03 16:31:34,338 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:31:34] "GET / HTTP/1.1" 200 -
+2026-07-03 16:31:34,602 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:31:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-03 16:31:34,602 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:31:34] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-07-03 16:31:34,807 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:31:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-03 16:31:59,107 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 16:31:59] "POST /index HTTP/1.1" 200 -
+2026-07-03 18:52:22,860 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 18:52:22,862 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 18:52:22,926 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-03 18:52:22,926 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-03 18:52:22,929 | INFO | werkzeug |  * Restarting with stat
+2026-07-03 18:52:23,605 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-03 18:52:23,607 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-03 18:52:23,634 | WARNING | werkzeug |  * Debugger is active!
+2026-07-03 18:52:24,078 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-03 18:53:52,565 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 18:53:52] "GET /health HTTP/1.1" 200 -
+2026-07-03 18:53:52,789 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 18:53:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-03 18:53:58,964 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 18:53:58] "GET / HTTP/1.1" 200 -
+2026-07-03 18:53:59,366 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 18:53:59] "GET /static/js/script.js HTTP/1.1" 200 -
+2026-07-03 18:53:59,369 | INFO | werkzeug | 127.0.0.1 - - [03/Jul/2026 18:53:59] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-07-05 18:53:23,599 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-05 18:53:23,606 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-05 18:53:24,221 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-05 18:53:24,221 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-05 18:53:24,225 | INFO | werkzeug |  * Restarting with stat
+2026-07-05 18:53:25,341 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-05 18:53:25,343 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-05 18:53:25,377 | WARNING | werkzeug |  * Debugger is active!
+2026-07-05 18:53:25,388 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-05 18:53:31,352 | INFO | werkzeug | 127.0.0.1 - - [05/Jul/2026 18:53:31] "GET / HTTP/1.1" 200 -
+2026-07-05 18:53:31,556 | INFO | werkzeug | 127.0.0.1 - - [05/Jul/2026 18:53:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-05 18:53:31,583 | INFO | werkzeug | 127.0.0.1 - - [05/Jul/2026 18:53:31] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-07-06 17:11:49,904 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-06 17:11:49,904 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-06 17:11:50,001 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-06 17:11:50,003 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-06 17:11:50,006 | INFO | werkzeug |  * Restarting with stat
+2026-07-06 17:12:05,252 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-06 17:12:05,256 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-06 17:12:05,284 | WARNING | werkzeug |  * Debugger is active!
+2026-07-06 17:12:05,293 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-06 17:12:20,811 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:12:20] "GET / HTTP/1.1" 200 -
+2026-07-06 17:12:21,162 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:12:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-06 17:12:21,196 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:12:21] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-07-06 17:15:21,724 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-07-06 17:15:22,602 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-07-06 17:15:22,858 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:22,858 | WARNING | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-07-06 17:15:22,871 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:22,912 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:23,523 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:23,532 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:23,598 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:23,623 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+2026-07-06 17:15:23,886 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:23,899 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:24,169 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:24,182 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md "HTTP/1.1 200 OK"
+2026-07-06 17:15:24,224 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md "HTTP/1.1 200 OK"
+2026-07-06 17:15:24,514 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:24,529 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:24,853 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:24,870 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:24,894 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:25,274 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:15:25,572 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:25,606 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:25,656 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:26,187 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-07-06 17:15:51,062 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:15:51,373 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:15:51,692 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:15:52,002 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:15:52,409 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:52,426 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:52,457 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:52,814 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:52,844 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:53,636 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:53,663 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:54,051 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:54,074 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:54,460 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-06 17:15:54,766 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-06 17:15:55,088 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:55,114 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/vocab.txt "HTTP/1.1 200 OK"
+2026-07-06 17:15:55,148 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/vocab.txt "HTTP/1.1 200 OK"
+2026-07-06 17:15:55,526 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:55,552 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:55,604 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:55,967 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:15:56,236 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:56,281 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:56,330 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:56,594 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-07-06 17:15:57,128 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:15:57,168 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:57,205 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-07-06 17:15:57,523 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+2026-07-06 17:15:59,704 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:15:59] "[31m[1mPOST /index HTTP/1.1[0m" 400 -
+2026-07-06 17:24:02,016 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-06 17:24:02,016 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-06 17:24:02,086 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-06 17:24:02,086 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-06 17:24:02,094 | INFO | werkzeug |  * Restarting with stat
+2026-07-06 17:24:14,329 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-06 17:24:14,329 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-06 17:24:14,350 | WARNING | werkzeug |  * Debugger is active!
+2026-07-06 17:24:14,361 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-06 17:24:18,840 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:24:18] "GET / HTTP/1.1" 200 -
+2026-07-06 17:24:19,177 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:24:19] "GET /static/js/script.js HTTP/1.1" 200 -
+2026-07-06 17:24:19,181 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:24:19] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-07-06 17:24:19,348 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:24:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-06 17:24:32,254 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-07-06 17:24:33,422 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:33,422 | WARNING | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-07-06 17:24:33,439 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:33,725 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:33,739 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:33,752 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+2026-07-06 17:24:34,076 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:34,092 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:34,445 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:34,491 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md "HTTP/1.1 200 OK"
+2026-07-06 17:24:34,781 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:34,799 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:35,155 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:35,172 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:35,468 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:24:35,778 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:35,784 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:36,800 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:24:37,108 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:24:37,351 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:24:37,616 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 17:24:37,926 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:37,941 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:38,233 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:38,244 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:38,531 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:38,557 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:38,848 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:38,862 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:39,188 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-06 17:24:39,454 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-06 17:24:39,894 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 17:24:39,916 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-07-06 17:24:40,281 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+2026-07-06 17:24:45,007 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 17:24:45] "POST /index HTTP/1.1" 200 -
+2026-07-06 18:56:41,983 | INFO | werkzeug |  * Detected change in 'C:\\Users\\subhr\\OneDrive\\Desktop\\youtube_search_engine\\routes\\rag_routes.py', reloading
+2026-07-06 18:56:47,465 | INFO | werkzeug |  * Restarting with stat
+2026-07-06 19:54:14,038 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-06 19:54:14,038 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-06 19:54:14,083 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-06 19:54:14,084 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-06 19:54:14,085 | INFO | werkzeug |  * Restarting with stat
+2026-07-06 19:54:23,763 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-06 19:54:23,763 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-06 19:54:23,777 | WARNING | werkzeug |  * Debugger is active!
+2026-07-06 19:54:23,783 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-06 19:54:31,022 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 19:54:31] "GET / HTTP/1.1" 200 -
+2026-07-06 19:54:31,312 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 19:54:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-06 19:54:31,317 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 19:54:31] "GET /static/js/script.js HTTP/1.1" 200 -
+2026-07-06 19:54:41,600 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-07-06 19:54:42,375 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:42,409 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:42,685 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:42,685 | WARNING | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-07-06 19:54:42,696 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:42,701 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+2026-07-06 19:54:42,950 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:42,967 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:43,247 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:43,258 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md "HTTP/1.1 200 OK"
+2026-07-06 19:54:43,543 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:43,559 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:43,820 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:43,836 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:44,090 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 19:54:44,412 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:44,419 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:45,419 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 19:54:45,669 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 19:54:45,935 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 19:54:46,203 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 19:54:46,465 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:46,480 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:46,749 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:46,783 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:47,045 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:47,070 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:47,323 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:47,347 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:47,636 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-06 19:54:47,899 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-06 19:54:48,286 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 19:54:48,301 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-07-06 19:54:48,580 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+2026-07-06 19:54:59,787 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 19:54:59] "POST /index HTTP/1.1" 200 -
+2026-07-06 20:00:27,761 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-06 20:00:27,761 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-06 20:00:27,804 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-06 20:00:27,805 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-07-06 20:00:27,807 | INFO | werkzeug |  * Restarting with stat
+2026-07-06 20:00:36,045 | INFO | youtube_rag | Starting YouTube RAG Application...
+2026-07-06 20:00:36,045 | INFO | youtube_rag | Blueprints registered successfully.
+2026-07-06 20:00:36,062 | WARNING | werkzeug |  * Debugger is active!
+2026-07-06 20:00:36,082 | INFO | werkzeug |  * Debugger PIN: 111-076-207
+2026-07-06 20:01:23,153 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 20:01:23] "GET / HTTP/1.1" 200 -
+2026-07-06 20:01:23,412 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 20:01:23] "GET /static/js/script.js HTTP/1.1" 200 -
+2026-07-06 20:01:23,414 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 20:01:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-06 20:01:33,494 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-07-06 20:01:34,274 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:34,275 | WARNING | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-07-06 20:01:34,284 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:34,539 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:34,553 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:34,562 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+2026-07-06 20:01:34,844 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:34,863 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:35,126 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:35,135 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md "HTTP/1.1 200 OK"
+2026-07-06 20:01:35,403 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:35,403 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:35,683 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:35,697 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:35,961 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:01:36,218 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:36,239 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:37,278 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:01:37,565 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:01:37,811 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:01:38,068 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:01:38,350 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:38,364 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:38,633 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:38,648 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:38,932 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:38,932 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:39,184 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:39,252 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:39,528 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-06 20:01:39,809 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-06 20:01:40,148 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:01:40,164 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-07-06 20:01:40,442 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+2026-07-06 20:01:43,888 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 20:01:43] "POST /index HTTP/1.1" 200 -
+2026-07-06 20:02:06,670 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-07-06 20:02:07,010 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:07,013 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:07,275 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:07,295 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:07,306 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+2026-07-06 20:02:07,575 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:07,591 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:07,900 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:07,918 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md "HTTP/1.1 200 OK"
+2026-07-06 20:02:08,181 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:08,185 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:08,467 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:08,483 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:08,746 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:02:09,032 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:09,046 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:09,500 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:02:09,763 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:02:10,043 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:02:10,293 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:02:10,545 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:10,573 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:10,825 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:10,841 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:11,108 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:11,122 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:11,388 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:11,411 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:11,685 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-06 20:02:11,944 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-06 20:02:12,309 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:02:12,325 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-07-06 20:02:12,589 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+2026-07-06 20:02:14,162 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-06 20:02:14,198 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 20:02:14] "POST /ask HTTP/1.1" 200 -
+2026-07-06 20:03:15,743 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-07-06 20:03:16,069 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:16,081 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:16,350 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:16,363 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:16,373 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from BAAI/bge-small-en-v1.5.
+2026-07-06 20:03:16,642 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:16,658 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:16,938 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:16,956 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md "HTTP/1.1 200 OK"
+2026-07-06 20:03:17,234 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:17,253 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/modules.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:17,503 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:17,519 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:17,827 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:03:18,083 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:18,089 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:18,763 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:03:19,045 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:03:19,306 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:03:19,571 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-07-06 20:03:19,825 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:19,839 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:20,141 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:20,156 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:20,435 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:20,447 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:20,735 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:20,743 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:20,986 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-07-06 20:03:21,260 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-07-06 20:03:21,615 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-07-06 20:03:21,637 | INFO | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-small-en-v1.5/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-07-06 20:03:21,886 | INFO | httpx | HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+2026-07-06 20:03:22,977 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-06 20:03:22,977 | INFO | werkzeug | 127.0.0.1 - - [06/Jul/2026 20:03:22] "POST /ask HTTP/1.1" 200 -

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>YouTube RAG Search Engine</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🎥 YouTube RAG Search Engine</h1>
+
+        <p>
+            Chat with one or multiple YouTube videos using AI.
+        </p>
+
+    </header>
+
+    <div class="main-layout">
+
+        <!-- Left Panel -->
+
+        <section class="card left-panel">
+
+            <h2>YouTube URLs</h2>
+
+            <textarea
+                id="videoUrls"
+                placeholder="Paste one or multiple YouTube URLs here..."
+            ></textarea>
+
+            <button id="indexButton">
+                📥 Index Videos
+            </button>
+
+            <div id="status">
+                Ready to index videos.
+            </div>
+
+        </section>
+
+        <!-- Right Panel -->
+
+        <section class="card right-panel">
+
+            <h2>AI Chat</h2>
+
+            <div id="chatBox">
+
+                <div class="bot-message">
+
+                    👋 Welcome!
+
+                    <br><br>
+
+                    Index one or more YouTube videos.
+
+                    <br><br>
+
+                    Then ask me anything about them.
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <section class="card">
+
+        <h2>Ask a Question</h2>
+
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Ask your question..."
+            >
+
+            <button id="askButton">
+
+                Send ➜
+
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="{{ url_for('static',
+filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
